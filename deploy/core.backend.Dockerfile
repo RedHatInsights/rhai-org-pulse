@@ -34,7 +34,7 @@ COPY package.json package-lock.json ./
 RUN npm ci --omit=dev
 
 # Stage 2: Red Hat Hardened Node.js runtime (distroless-like, minimal CVE surface)
-FROM registry.access.redhat.com/hi/nodejs:22.23.1@sha256:2da12654c0a5897d03970743e1a678ca899b29332d5b5ffd7636ed122f51a511 AS core
+FROM registry.access.redhat.com/hi/nodejs:22.23.5@sha256:797cb1bc6a9b97430132df7e007d42ae4de82583ccaf621c628d3648a59bffee AS core
 
 USER 0
 
