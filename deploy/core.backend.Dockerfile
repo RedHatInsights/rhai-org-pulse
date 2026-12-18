@@ -9,7 +9,7 @@
 # Modules are auto-discovered at startup via filesystem scan.
 
 # Stage 1: Install system deps and node_modules
-FROM registry.access.redhat.com/ubi9/nodejs-22-minimal:9.8-1785287245@sha256:22478b029a3723d240fb7a7751e0d5e9655c54352e9f9f55206d060786839143 AS build
+FROM registry.access.redhat.com/ubi9/nodejs-22-minimal:9.9-1797552700@sha256:c9f05c9f81f555bb885655b8108cd3de40719224f61e259d4d302bc12d9239b1 AS build
 
 USER 0
 
