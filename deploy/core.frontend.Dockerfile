@@ -5,7 +5,7 @@
 # core.frontend-builder.Dockerfile + core.frontend-runtime.Dockerfile instead.
 
 # Stage 1: Build the Vue SPA
-FROM registry.access.redhat.com/ubi9/nodejs-22-minimal:9.8-1785287245@sha256:22478b029a3723d240fb7a7751e0d5e9655c54352e9f9f55206d060786839143 AS core-build
+FROM registry.access.redhat.com/ubi9/nodejs-22-minimal:9.9-1797942362@sha256:ebc25b1c7ff9430d5508546df8a8c75e2cc226c7e7e493de0337ca45bbd6b32b AS core-build
 
 USER 0
 
